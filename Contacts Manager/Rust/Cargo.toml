@@ -1,0 +1,6 @@
+[workspace]
+members =  [ "mainf", "cratef" ]
+resolver = "3"
+
+[workspace.dependencies]
+cratef = { path = "cratef" }
